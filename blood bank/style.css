@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: #f9f9f9;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #ff0000;
+}
+
+.logo img {
+    height: 30px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+}
+
+.search-bar input {
+    width: 300px;
+    padding: 8px;
+    border: none;
+    border-radius: 2px;
+}
+
+.search-bar button {
+    padding: 8px 12px;
+    background-color: #cccccc;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.user-profile img {
+    height: 30px;
+    border-radius: 50%;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.main-content h2 {
+    margin-bottom: 20px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.video {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.video img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.video h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.video p {
+    font-size: 14px;
+    color: #606060;
+}
